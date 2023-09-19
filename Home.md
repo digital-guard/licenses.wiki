@@ -1,5 +1,9 @@
 Welcome to the licenses wiki!
 
+## Implicidade
+
+O Brasil adota o princípio [*Ignorantia juris non excusat*](https://en.wikipedia.org/wiki/Ignorantia_juris_non_excusat), conforme do Art. 3º da [Lei daIntrodução de 1942](https://www.lexml.gov.br/urn/urn:lex:br:federal:decreto.lei:1942-09-04;4657), "Ninguém se escusa de cumprir a lei, alegando que não a conhece". Neste contexto lógico a noção de "licença implícita"  se equipara funcionalmente à noção de "licença explícita".
+
 ## Nomenclatura dos arquivos em data/report
 
 Explicando a sintaxe dos arquivos através de exemplos.
