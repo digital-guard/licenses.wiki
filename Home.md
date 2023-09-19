@@ -1,8 +1,10 @@
 Welcome to the licenses wiki!
 
-## Implicidade
+## Implicidade da licença
 
-O Brasil adota o princípio [*Ignorantia juris non excusat*](https://en.wikipedia.org/wiki/Ignorantia_juris_non_excusat), conforme do Art. 3º da [Lei daIntrodução de 1942](https://www.lexml.gov.br/urn/urn:lex:br:federal:decreto.lei:1942-09-04;4657), "Ninguém se escusa de cumprir a lei, alegando que não a conhece". Neste contexto lógico a noção de "licença implícita"  se equipara funcionalmente à noção de "licença explícita".
+Sobre os [*reports*](https://github.com/digital-guard/licenses/tree/master/reports), exemplo da legislação brasileira.
+
+O Brasil adota o princípio [*Ignorantia juris non excusat*](https://en.wikipedia.org/wiki/Ignorantia_juris_non_excusat), conforme do Art. 3º da [Lei daIntrodução de 1942](https://www.lexml.gov.br/urn/urn:lex:br:federal:decreto.lei:1942-09-04;4657), "Ninguém se escusa de cumprir a lei, alegando que não a conhece". Neste contexto lógico a noção de "licença implícita"  se equipara funcionalmente à noção de "licença explícita". Fazemos essa equiparação através da atribuição de uma [família de licença](https://github.com/digital-guard/licenses/blob/master/data/families.csv) na conclusão de cada relatório. Eventualmente essa 
 
 ## Nomenclatura dos arquivos em data/report
 
