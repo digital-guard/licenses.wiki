@@ -6,3 +6,6 @@ OSM-BR:
 Issues:
 * https://github.com/digital-guard/licenses/issues/3
 * ...
+
+Outros:
+* https://wiki.addressforall.org/doc/Dados_abertos
